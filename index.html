@@ -22,6 +22,10 @@
         .font-sora {
             font-family: 'Sora', sans-serif;
         }
+        .product-card {
+            background-image: linear-gradient(to bottom, #53DB3A, #ffffff);
+        }
+
      </style>
     <script>
         tailwind.config = {
@@ -30,6 +34,7 @@
             colors: {
                 'veg-primary': '#22c55e',
                 'hero-bg': '#efebe3',
+                'prod-gradient':'#53DB3A ',
             }
             }
         }
@@ -125,7 +130,7 @@
                             <img
                                 src="./images/service.png"
                                 alt="services"
-                                class="w-24 h-24 object-contain" 
+                                class="w-24 h-24 object-contain"
                             />
                             </div>
                         </figure>
@@ -166,6 +171,161 @@
                             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt</p>
                         </div>
                 </div>
+         </section>
+         <!-- Popular Products Section -->
+        <section class="bg-hero-bg pt-12 md:pt-20 pb-24">
+            <h1 class="text-4xl font-semibold text-veg-primary mb-12 px-5 lg:px-32">Popular Products</h1>
+            <div class="px-5 lg:px-32 grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <div class="product-card lg:col-span-1 rounded-2xl p-8 relative h-full min-h-[300px] flex flex-col justify-start shadow-sm border-none overflow-hidden">
+                    <h3 class="text-white text-3xl font-bold mb-3">30% off</h3>
+                    <p class="text-gray-800 mb-6 font-medium leading-relaxed">
+                        Discover a world of treats, toys, and essentials handpicked for
+                    </p>
+                    <button class="btn bg-white text-black border-none px-8 py-2 rounded font-bold w-fit z-10">Buy Now</button>
+                    <img
+                        src="./images/vegetable-offer.png"
+                        alt="vegetable-offer"
+                        class="absolute bottom-0 right-0 w-48 object-contain z-0"
+                    >
+                </div>
+                <!-- Product Grid   -->
+                <div class="lg:col-span-2 grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Product Card 1 -->
+                    <div class="bg-white p-4 rounded-2xl flex items-center gap-4 shadow-sm hover:shadow-md transition cursor-pointer">
+                        <div class="bg-[#F7F7F7] rounded-xl p-3 w-20 h-20 flex justify-center items-center">
+                            <img src="./images/onion.png" alt="onion" class="w-full h-full object-contain">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-1 mb-1">
+                                <i class="fa-solid fa-star text-yellow-400 text-xs"></i>
+                                <span class="text-xs text-gray-500 font-bold">4.5</span>
+                            </div>
+                            <h3 class="font-semibold text-base text-black">Onion 1 KG</h3>
+                            <p class="font-bold text-sm text-black">$39.99</p>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 2 -->
+                    <div class="bg-white p-4 rounded-2xl flex items-center gap-4 shadow-sm hover:shadow-md transition cursor-pointer">
+                        <div class="bg-[#F7F7F7] rounded-xl p-3 w-20 h-20 flex justify-center items-center">
+                            <img src="./images/tomato.png" alt="tomato" class="w-full h-full object-contain">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-1 mb-1">
+                                <i class="fa-solid fa-star text-yellow-400 text-xs"></i>
+                                <span class="text-xs text-gray-500 font-bold">4.5</span>
+                            </div>
+                            <h3 class="font-semibold text-base text-black">Tomato 500 g</h3>
+                            <p class="font-bold text-sm text-black">$39.99</p>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 3 -->
+                    <div class="bg-white p-4 rounded-2xl flex items-center gap-4 shadow-sm hover:shadow-md transition cursor-pointer">
+                        <div class="bg-[#F7F7F7] rounded-xl p-3 w-20 h-20 flex justify-center items-center">
+                            <img src="./images/potato.png" alt="potato" class="w-full h-full object-contain">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-1 mb-1">
+                                <i class="fa-solid fa-star text-yellow-400 text-xs"></i>
+                                <span class="text-xs text-gray-500 font-bold">4.5</span>
+                            </div>
+                            <h3 class="font-semibold text-base text-black">Potato 1 KG</h3>
+                            <p class="font-bold text-sm text-black">$39.99</p>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 4 -->
+                    <div class="bg-white p-4 rounded-2xl flex items-center gap-4 shadow-sm hover:shadow-md transition cursor-pointer">
+                        <div class="bg-[#F7F7F7] rounded-xl p-3 w-20 h-20 flex justify-center items-center">
+                            <img src="./images/tomato.png" alt="tomato" class="w-full h-full object-contain">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-1 mb-1">
+                                <i class="fa-solid fa-star text-yellow-400 text-xs"></i>
+                                <span class="text-xs text-gray-500 font-bold">4.5</span>
+                            </div>
+                            <h3 class="font-semibold text-base text-black">Tomato 500 g</h3>
+                            <p class="font-bold text-sm text-black">$39.99</p>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 5 -->
+                    <div class="bg-white p-4 rounded-2xl flex items-center gap-4 shadow-sm hover:shadow-md transition cursor-pointer">
+                        <div class="bg-[#F7F7F7] rounded-xl p-3 w-20 h-20 flex justify-center items-center">
+                            <img src="./images/onion.png" alt="onion" class="w-full h-full object-contain">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-1 mb-1">
+                                <i class="fa-solid fa-star text-yellow-400 text-xs"></i>
+                                <span class="text-xs text-gray-500 font-bold">4.5</span>
+                            </div>
+                            <h3 class="font-semibold text-base text-black">Onion 1 KG</h3>
+                            <p class="font-bold text-sm text-black">$39.99</p>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 6 -->
+                    <div class="bg-white p-4 rounded-2xl flex items-center gap-4 shadow-sm hover:shadow-md transition cursor-pointer">
+                        <div class="bg-[#F7F7F7] rounded-xl p-3 w-20 h-20 flex justify-center items-center">
+                            <img src="./images/tomato.png" alt="tomato" class="w-full h-full object-contain">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-1 mb-1">
+                                <i class="fa-solid fa-star text-yellow-400 text-xs"></i>
+                                <span class="text-xs text-gray-500 font-bold">4.5</span>
+                            </div>
+                            <h3 class="font-semibold text-base text-black">Tomato 500 g</h3>
+                            <p class="font-bold text-sm text-black">$39.99</p>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 7 -->
+                    <div class="bg-white p-4 rounded-2xl flex items-center gap-4 shadow-sm hover:shadow-md transition cursor-pointer">
+                        <div class="bg-[#F7F7F7] rounded-xl p-3 w-20 h-20 flex justify-center items-center">
+                            <img src="./images/onion.png" alt="onion" class="w-full h-full object-contain">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-1 mb-1">
+                                <i class="fa-solid fa-star text-yellow-400 text-xs"></i>
+                                <span class="text-xs text-gray-500 font-bold">4.5</span>
+                            </div>
+                            <h3 class="font-semibold text-base text-black">Onion 1 KG</h3>
+                            <p class="font-bold text-sm text-black">$39.99</p>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 8 -->
+                    <div class="bg-white p-4 rounded-2xl flex items-center gap-4 shadow-sm hover:shadow-md transition cursor-pointer">
+                        <div class="bg-[#F7F7F7] rounded-xl p-3 w-20 h-20 flex justify-center items-center">
+                            <img src="./images/potato.png" alt="potato" class="w-full h-full object-contain">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-1 mb-1">
+                                <i class="fa-solid fa-star text-yellow-400 text-xs"></i>
+                                <span class="text-xs text-gray-500 font-bold">4.5</span>
+                            </div>
+                            <h3 class="font-semibold text-base text-black">Potato 1 KG</h3>
+                            <p class="font-bold text-sm text-black">$39.99</p>
+                        </div>
+                    </div>
+                    <!-- Product Card 9 -->
+                    <div class="bg-white p-4 rounded-2xl items-center gap-4 shadow-sm hover:shadow-md transition cursor-pointer hidden lg:flex">
+                        <div class="bg-[#F7F7F7] rounded-xl p-3 w-20 h-20 flex justify-center items-center">
+                            <img src="./images/potato.png" alt="potato" class="w-full h-full object-contain">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-1 mb-1">
+                                <i class="fa-solid fa-star text-yellow-400 text-xs"></i>
+                                <span class="text-xs text-gray-500 font-bold">4.5</span>
+                            </div>
+                            <h3 class="font-semibold text-base text-black">Potato 1 KG</h3>
+                            <p class="font-bold text-sm text-black">$39.99</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
          </section>
     </main>
     <footer></footer>
